@@ -12,8 +12,7 @@ Gold Layer: Houses business-ready data modeled into a star schema required for r
 
 📖 Project Overview
 In this project, you:
-
-Design the architecture: a modern data warehouse with three layers, bronze, silver and gold.
-Build the ETL pipelines: load the source files and move the data through the layers.
-Model the data: facts and dimensions, ready for reports.
-Analyze it: answer business questions with SQL.
+            1.Design the architecture: a modern data warehouse with three layers, bronze, silver and gold
+            2.Build the ETL pipelines: load the source files and move the data through the layers.
+            3.Model the data: facts and dimensions, ready for reports.
+            4.Analyze it: answer business questions with SQL.
