@@ -1,4 +1,4 @@
-# sql-data-warehouse-project
+# SQL Data Warehouse Project
 I built a modern data warehouse using SQL Server, covering the full process from ETL to analytics. I designed data models to organize and transform data, developed ETL workflows to load it into the warehouse, and created a foundation for reliable reporting and analysis. This project highlights my practical experience with SQL Server, data engineering, and turning raw data into useful insights.
 
 🏗️ Data Architecture
@@ -7,3 +7,13 @@ The data architecture for this project follows Medallion Architecture Bronze, Si
 Bronze Layer: Stores raw data as-is from the source systems. Data is ingested from CSV Files into SQL Server Database.
 Silver Layer: This layer includes data cleansing, standardization, and normalization processes to prepare data for analysis.
 Gold Layer: Houses business-ready data modeled into a star schema required for reporting and analytics.
+
+
+
+📖 Project Overview
+In this project, you:
+
+Design the architecture: a modern data warehouse with three layers, bronze, silver and gold.
+Build the ETL pipelines: load the source files and move the data through the layers.
+Model the data: facts and dimensions, ready for reports.
+Analyze it: answer business questions with SQL.
