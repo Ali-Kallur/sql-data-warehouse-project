@@ -1,2 +1,2 @@
 # sql-data-warehouse-project
-Building a modern data warehouse with SQL Server, including ETL processes, data modeling and analytics.
+I built a modern data warehouse using SQL Server, covering the full process from ETL to analytics. I designed data models to organize and transform data, developed ETL workflows to load it into the warehouse, and created a foundation for reliable reporting and analysis. This project highlights my practical experience with SQL Server, data engineering, and turning raw data into useful insights.
