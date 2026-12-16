@@ -25,6 +25,8 @@ sql-data-warehouse-project/
 
 The data architecture for this project follows Medallion Architecture **Bronze**, **Silver**, and **Gold** layers:
 
+<img width="4096" height="2911" alt="IMG_20261214_175828" src="https://github.com/user-attachments/assets/6461c753-3005-41fb-b280-9dbd65110e8a" />
+
 
 1. **Bronze Layer**: Stores raw data as-is from the source systems. Data is ingested from CSV Files into SQL Server Database.
 2. **Silver Layer**: This layer includes data cleansing, standardization, and normalization processes to prepare data for analysis.
