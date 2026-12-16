@@ -1,14 +1,9 @@
 # SQL Data Warehouse Project
 I built a modern data warehouse using SQL Server, covering the full process from ETL to analytics. I designed data models to organize and transform data, developed ETL workflows to load it into the warehouse, and created a foundation for reliable reporting and analysis. This project highlights my practical experience with SQL Server, data engineering, and turning raw data into useful insights.
 
-
 The materials of the data warehouse project: the source files, every script from the videos, and the docs.
 
-⭐ If this project helps you, star the repository so other learners can find it too.
-
 You take raw files from two systems, a CRM and an ERP, and build one data warehouse in SQL Server. At the end, the data is clean and ready for analysis.
-
-**New here? Open the setup guide in the `00_setup` folder.** It walks you through installing SQL Server and creating the database, on Windows and Mac, with the fixes for the common errors.
 
 ```
 sql-data-warehouse-project/
@@ -24,9 +19,6 @@ sql-data-warehouse-project/
 │   └── gold/               builds the tables for analysis
 └── 04_tests/               checks the quality of the silver and gold data
 ```
-
-The project reads the six files from `C:\sql\dwh_project\01_datasets\`. Put the folder there, or change the six paths in `03_scripts/bronze/proc_load_bronze.sql`. The videos show the folders without numbers: `datasets` there is `01_datasets` here, `scripts` is `03_scripts`.
-
 
 ---
 ## 🏗️ Data Architecture
